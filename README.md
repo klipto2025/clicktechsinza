@@ -1,0 +1,2 @@
+# clicktechsinza
+computer retail shop
